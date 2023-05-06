@@ -36,10 +36,10 @@ tag : `토요스터디` `제출용` `type`
     </details>
 
 - <details close>
-  <summary>orderError</summary>
+  <summary>OrderError</summary>
 
     ```swift
-    enum orderError: Error {
+    enum OrderError: Error {
         case wrongInput
         case outOfStock
     }
