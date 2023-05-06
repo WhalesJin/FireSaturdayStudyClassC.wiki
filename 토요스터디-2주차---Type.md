@@ -15,7 +15,8 @@ tag : `토요스터디` `제출용` `type`
 
 | 구매 | 품절 | 두 번 구매 |
 | :--------: | :--------: | :--------: |
-| ![](https://hackmd.io/_uploads/SyTuVVVNn.gif) | ![](https://hackmd.io/_uploads/ry6u4EVVh.gif) | ![](https://hackmd.io/_uploads/r1a_VNNVn.gif) |
+| ![studyWeek2_구매완료](https://user-images.githubusercontent.com/124643545/236645531-e2180c5d-d04a-4778-804e-8c177ae58e1f.gif) | ![studyWeek2_품절](https://user-images.githubusercontent.com/124643545/236645550-ee96b1eb-b3a0-41cc-af22-b1ed5d382eb5.gif) | ![studyWeek2_두번 구매](https://user-images.githubusercontent.com/124643545/236645564-db350377-49cd-4e6d-abbc-b8125c3ebbb7.gif) |
+
 
 
 ### 타입별 코드
