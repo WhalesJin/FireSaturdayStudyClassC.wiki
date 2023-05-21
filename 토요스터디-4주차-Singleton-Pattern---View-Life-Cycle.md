@@ -28,7 +28,7 @@
 
 #### 🔎 화면 전환 시 View Life Cycle과 관련한 메서드가 어떤 순서로 호출되는지 확인합시다.
 
-<Img src="https://hackmd.io/_uploads/BJkqNx8B3.png" width="800">
+<Img src="https://github.com/DasanKim/study/tree/main/week4/image/lifeCycle.jpg" width="800">
 
 - `Same As Destination(or Automatic)`인 경우, 두번째 뷰가 첫번째 뷰 위에 나타나지만 Life Cycle을 통하여 첫번째 뷰가 사라지지 않고 두번째 뷰 뒤에 있음을 알 수 있습니다.
 - `Full Screen`인 경우, Life Cycle을 통하여 두번째 뷰가 첫번째 뷰를 다 덮기 때문에 MainViewController의 뷰가 사라졌다가 나타나는 것을 볼 수 있습니다.
@@ -53,8 +53,6 @@ class PointManager {
    private init() {}
 }
 ```
-
-
 
 ---
 
