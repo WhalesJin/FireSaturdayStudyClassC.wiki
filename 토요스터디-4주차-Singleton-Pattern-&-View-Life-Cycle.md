@@ -33,12 +33,6 @@
 - `Same As Destination(or Automatic)`인 경우, 두번째 뷰가 첫번째 뷰 위에 나타나지만 Life Cycle을 통하여 첫번째 뷰가 사라지지 않고 두번째 뷰 뒤에 있음을 알 수 있습니다.
 - `Full Screen`인 경우, Life Cycle을 통하여 두번째 뷰가 첫번째 뷰를 다 덮기 때문에 MainViewController의 뷰가 사라졌다가 나타나는 것을 볼 수 있습니다.
 
-> **view hierarchy으로도 볼 수 있는** Same As Destination와 Full Screen의 차이
-
-|Same As Destination|Full Screen|
-|:---:|:---:|
-| <img src= "https://github.com/DasanKim/study/blob/main/week4/image/sameAsDestination.png?raw=true" width="400">| <img src= "https://github.com/DasanKim/study/blob/main/week4/image/fullScreen.png?raw=true" width="400">|
-
 ---
 
 ### 📜 실험 2: Singleton Pattern을 활용해 다수의 ViewController에서 하나의 정보를 공유해봅시다.
