@@ -1,45 +1,39 @@
-###### tags: `study`
-
 # 230520 불타는 토요스터디 🔥
 
 ---
 ## 참여자
-[Whales 🐳](https://github.com/WhalesJin) - 추후 추가
-[Dasan 🏞️](https://github.com/DasanKim)
-[Moon 🌙](https://github.com/hojun-jo)
-[Kobe 🏀](https://github.com/devKobe24)
+[Whales 🐳](https://github.com/WhalesJin), [Dasan 🏞️](https://github.com/DasanKim), [Moon 🌙](https://github.com/hojun-jo), [Kobe 🏀](https://github.com/devKobe24)<br>
 
 ---
 
-## 실험 주제
+## 📃 실험 주제
 - Singleton Pattern / View Life Cycle
-
-### 🎯 실험 목표
-- View Life Cycle과 관련된 메서드가 언제, 어떤 상황에서 호출되는지 알 수 있다. 🙋‍♂️
-- Singleton Pattern을 활용해 다수의 View Controller가 정보를 공유하도록 할 수 있다. 🙋‍♂️
+- 실험 목표
+  - View Life Cycle과 관련된 메서드가 언제, 어떤 상황에서 호출되는지 알 수 있다. 🙋‍♂️
+  - Singleton Pattern을 활용해 다수의 View Controller가 정보를 공유하도록 할 수 있다. 🙋‍♂️
 
 ---
-## 실험내용
+## 📝 실험 내용
 
-### 📜 실험 1
+### 🔬 실험 1: ViewController Life Cycle
 - ViewController 전환 시 호출되는 Life Cycle 관련 메서드를 확인해봅시다.
 
-#### 🔎 View Life Cycle을 담당하는 메서드들을 재정의해 호출되는 시점을 파악해봅시다.
-
+🔎 **View Life Cycle을 담당하는 메서드들을 재정의해 호출되는 시점을 파악해봅시다.**
 - 아래 각자의 코드 참고
 > loadView()는 super 키워드를 쓰면 안된다고 한다. 그 이유에 대한 고찰은 추가 실험 키워드에서 계속됩니다.
 
-#### 🔎 화면 전환 시 View Life Cycle과 관련한 메서드가 어떤 순서로 호출되는지 확인합시다.
+🔎 **화면 전환 시 View Life Cycle과 관련한 메서드가 어떤 순서로 호출되는지 확인합시다.**
 
 <img src= "https://github.com/DasanKim/study/blob/main/week4/image/lifeCycle.jpg?raw=true" width="800">
 
-- `Same As Destination(or Automatic)`인 경우, 두번째 뷰가 첫번째 뷰 위에 나타나지만 Life Cycle을 통하여 첫번째 뷰가 사라지지 않고 두번째 뷰 뒤에 있음을 알 수 있습니다.
-- `Full Screen`인 경우, Life Cycle을 통하여 두번째 뷰가 첫번째 뷰를 다 덮기 때문에 MainViewController의 뷰가 사라졌다가 나타나는 것을 볼 수 있습니다.
+  - `Same As Destination(or Automatic)`인 경우, 두번째 뷰가 첫번째 뷰 위에 나타나지만 Life Cycle을 통하여 첫번째 뷰가 사라지지 않고 두번째 뷰 뒤에 있음을 알 수 있습니다.
+  - `Full Screen`인 경우, Life Cycle을 통하여 두번째 뷰가 첫번째 뷰를 다 덮기 때문에 MainViewController의 뷰가 사라졌다가 나타나는 것을 볼 수 있습니다.
 
 ---
 
-### 📜 실험 2
-- Singleton Pattern을 활용해 다수의 ViewController에서 하나의 정보를 공유해봅시다.
+### 🔬 실험 2: Singleton Pattern
+
+🔎 **Singleton Pattern을 활용해 다수의 ViewController에서 하나의 정보를 공유해봅시다.**
 
 - 아래와 같이 PointManager을 Singleton class으로 만든 후, 서로 다른 ViewController에서 point에 접근할 수 있도록 하였습니다.
 
@@ -54,13 +48,13 @@ class PointManager {
 
 ---
 
-### 📜 추가 실험 키워드
+### 🔬 추가 실험 키워드
 
-#### 🔎 Delegation Pattern
+🔎 **Delegation Pattern**
 
 - [공식 문서](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/protocols/#Delegation) 읽고 코드로 연습해보았습니다.
 
-#### 🔎 super 키워드의 역할
+🔎 **super 키워드의 역할**
 > iOS에서 ‘**super**’ 키워드는 부모 클래스의 메서드, 프로퍼티 및 초기화를 호출하고 부모 클래스에 대한 접근을 제공하는 역할을 합니다.
 
 1. **부모 클래스의 메서드 호출**
@@ -130,7 +124,7 @@ class PointManager {
     
     부모 클래스의 메서드, 프로퍼티, 초기화에 접근하여 코드의 재사용성과 확장성을 높이는 데 사용됩니다.
    
-#### 🔎 super.loadView()를 사용하면 안되는 이유
+🔎 **super.loadView()를 사용하면 안되는 이유**
 
 iOS의 ‘**loadView()**’ 메서드에서 ‘**super.loadView()**’를 호출해서는 안 되는 이유는 ‘**loadView()**’ 메서드가 뷰 컨트롤러의 뷰를 생성하고 설정하는 역할을 수행하기 때문입니다.
 
