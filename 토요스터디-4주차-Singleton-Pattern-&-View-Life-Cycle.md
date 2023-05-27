@@ -2,12 +2,6 @@
 
 # 230520 불타는 토요스터디 🔥
 
-[2주차 토요스터디[9기] C반](https://github.com/WhalesJin/FireSaturdayStudyClassC/wiki/%ED%86%A0%EC%9A%94%EC%8A%A4%ED%84%B0%EB%94%94-2%EC%A3%BC%EC%B0%A8---Type#2%EC%A3%BC%EC%B0%A8-%ED%86%A0%EC%9A%94%EC%8A%A4%ED%84%B0%EB%94%949%EA%B8%B0-c%EB%B0%98)
-[참여자](https://github.com/WhalesJin/FireSaturdayStudyClassC/wiki/%ED%86%A0%EC%9A%94%EC%8A%A4%ED%84%B0%EB%94%94-2%EC%A3%BC%EC%B0%A8---Type#%EC%B0%B8%EC%97%AC%EC%9E%90)
-[실험 주제](https://github.com/WhalesJin/FireSaturdayStudyClassC/wiki/%ED%86%A0%EC%9A%94%EC%8A%A4%ED%84%B0%EB%94%94-2%EC%A3%BC%EC%B0%A8---Type#%EC%8B%A4%ED%97%98-%EC%A3%BC%EC%A0%9C)
-[실험내용](https://github.com/WhalesJin/FireSaturdayStudyClassC/wiki/%ED%86%A0%EC%9A%94%EC%8A%A4%ED%84%B0%EB%94%94-2%EC%A3%BC%EC%B0%A8---Type#%EC%8B%A4%ED%97%98%EB%82%B4%EC%9A%A9)
-[타입별 코드](https://github.com/WhalesJin/FireSaturdayStudyClassC/wiki/%ED%86%A0%EC%9A%94%EC%8A%A4%ED%84%B0%EB%94%94-2%EC%A3%BC%EC%B0%A8---Type#%ED%83%80%EC%9E%85%EB%B3%84-%EC%BD%94%EB%93%9C)
-
 ---
 ## 참여자
 [Whales 🐳](https://github.com/WhalesJin) - 추후 추가
@@ -17,7 +11,8 @@
 
 ---
 
-## 실험주제 : Singleton Pattern / View Life Cycle
+## 실험 주제
+- Singleton Pattern / View Life Cycle
 
 ### 🎯 실험 목표
 - View Life Cycle과 관련된 메서드가 언제, 어떤 상황에서 호출되는지 알 수 있다. 🙋‍♂️
@@ -26,7 +21,8 @@
 ---
 ## 실험내용
 
-### 📜 실험 1: ViewController 전환 시 호출되는 Life Cycle 관련 메서드를 확인해봅시다.
+### 📜 실험 1
+- ViewController 전환 시 호출되는 Life Cycle 관련 메서드를 확인해봅시다.
 
 #### 🔎 View Life Cycle을 담당하는 메서드들을 재정의해 호출되는 시점을 파악해봅시다.
 
@@ -42,7 +38,8 @@
 
 ---
 
-### 📜 실험 2: Singleton Pattern을 활용해 다수의 ViewController에서 하나의 정보를 공유해봅시다.
+### 📜 실험 2
+- Singleton Pattern을 활용해 다수의 ViewController에서 하나의 정보를 공유해봅시다.
 
 - 아래와 같이 PointManager을 Singleton class으로 만든 후, 서로 다른 ViewController에서 point에 접근할 수 있도록 하였습니다.
 
