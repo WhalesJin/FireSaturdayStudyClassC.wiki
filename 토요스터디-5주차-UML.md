@@ -21,7 +21,7 @@
 - 아래 각자의 코드 참고
 - 학습 내용
     - 클래스 다이어그램은 시스템의 클래스, 해당 특성, 작업(또는 메서드) 및 개체 간의 관계를 보여줌으로써 시스템의 구조를 설명하는 일종의 정적 구조 다이어그램이다.
-![](https://github.com/WhalesJin/FireSaturdayStudyClassC/assets/86751964/5389b01a-4b4f-4d6c-bb26-7a617b1d8416)
+<br>![](https://github.com/WhalesJin/FireSaturdayStudyClassC/assets/86751964/5389b01a-4b4f-4d6c-bb26-7a617b1d8416)<br>
     - 화살표 방향에 따라 “내가 저 클래스를 상속 받고 있다.” 이런 식으로 생각한다.
     - Association(연관)
         > 가장 상위의 개념
