@@ -108,6 +108,7 @@ extension ViewController: UICollectionViewDelegateFlowLayout {
 ```
 
 ### 🔎 심화
+(Thanks to Mary)
 ```swift
 extension ViewController: UICollectionViewDelegate {
     func scrollViewWillEndDragging(_ scrollView: UIScrollView, withVelocity velocity: CGPoint, targetContentOffset: UnsafeMutablePointer<CGPoint>) {
