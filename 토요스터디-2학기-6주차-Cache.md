@@ -16,7 +16,7 @@
 ## 🎯 실험 목표
 - NSCache와 URLCache를 사용하여 이미지 불러오기
 
-## NSCache
+## 🔎 NSCache
 
 NSCache 객체를 사용하여 생성 비용이 많이 드는 임시 데이터가 있는 객체를 임시로 저장한다.
 
@@ -67,7 +67,7 @@ func fetchImage(imageNum: Int, imageView: UIImageView) {
 ```
 
 
-## URLCache
+## 🔎 URLCache
 
 [NSURLRequest](https://developer.apple.com/documentation/foundation/nsurlrequest) 개체를 [CachedURLResponse](https://developer.apple.com/documentation/foundation/cachedurlresponse) 개체에 매핑하여 URL 로드 요청에 대한 응답 캐싱을 구현한다.
 
@@ -129,7 +129,7 @@ func fetchImage(imageNum: Int, imageView: UIImageView) {
 ```
 
 
-## NSCache vs URLCache
+## 🔎 NSCache vs URLCache
 
 
 
