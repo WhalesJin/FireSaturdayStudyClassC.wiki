@@ -49,7 +49,8 @@
             - A key whose value is a Boolean indicating whether or not to return `item data`
         - **kSecValueData**
             - A key whose value is the item's data
-   
+
+</br>
 
 - KeyChain에 저장된 Data를 꺼내오는 방법을 확인해봅시다.
 
@@ -93,9 +94,6 @@
         - 꺼내온 데이터를 저장하기 위한 변수로 사용됩니다.
         - 검색한 항목에 대한 참조를 반환합니다.
         - 이 매개변수를 통해 item의 데이터와 속성을 반환하는데, 해당 query dictionary에서 item result key를 사용하여 result의 형식을 지정할 수 있습니다.
-
-
-
 ---
 
 ### 📚 참고문서
