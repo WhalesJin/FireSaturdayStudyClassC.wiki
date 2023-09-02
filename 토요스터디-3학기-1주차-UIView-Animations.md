@@ -21,7 +21,7 @@
 
 #### 📋 Todo
 
-- UIView의 animate 메서드를 활용하여 `에러를 만난 코비` 이모티콘을 만들어봅시다!
+- UIView의 `animate` 메서드를 활용하여 `에러를 만난 코비` 이모티콘을 만들어봅시다!
 
 <img src = "https://github.com/devKobe24/images/blob/main/%E1%84%8B%E1%85%A6%E1%84%85%E1%85%A5%E1%84%85%E1%85%B3%E1%86%AF%E1%84%86%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A1%E1%86%AB%E1%84%8F%E1%85%A9%E1%84%87%E1%85%B5.gif?raw=true" alt="GIF" loop="infinite" width = 300>
 
