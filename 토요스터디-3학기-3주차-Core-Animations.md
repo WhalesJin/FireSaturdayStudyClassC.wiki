@@ -9,7 +9,7 @@
 
 ---
 
-## 주제: Core Animations ✏️
+## 주제: Core Animations
 
 ## 🎯 실험 목표
 - Layer를 활용해 원하는 형태의 View를 만들어보기
